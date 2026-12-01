@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-11-30T14:41:52Z",
-    "runs": 56
+    "last_run_at": "2026-12-01T14:41:59Z",
+    "runs": 57
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-11-30",
-    "generated_at": "2026-11-30T14:41:52Z",
+    "date": "2026-12-01",
+    "generated_at": "2026-12-01T14:41:59Z",
     "held": [],
     "ideas": [],
-    "market_read": "Sharp rebound in the AI/semi complex off deeply oversold levels: MU +16% on the week, NVDA +17.9%, TSM +15.1%, DELL +20%, AVGO +7.6% \u2014 yet all still 24\u201343% below 52-week highs, so this is a bounce inside a downtrend with IV still elevated (MU ~90%, DELL ~87%, MRNA ~93%). PANW is the only clean uptrend (+14.7% vs 20d, 7% from highs); WDAY and SHOP remain the weak side. For this account none of it is mechanically reachable: $58.86 of cash and options buying power.",
+    "market_read": "Risk-on bounce continues: energy leads (XLE +6.3% w/w, USO +7.3%, DVN +9.7%), and the beaten-up fintech/crypto complex is rallying off lows (HOOD +8.6%, PLTR +9.4%, SOFI +4.8%) \u2014 but COIN, HOOD, SOFI and SMCI are all still 45\u201360% below 52-week highs, so this is a bounce inside a downtrend with IV still fat (COIN ~79%, HOOD ~70%, SMCI ~90%). NIO reports today, so anything there is an event trade, not a premium trade. For this account the tape is academic: $58.86 of cash and options buying power, no positions, no resting orders.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Twenty-second straight session with nothing placeable at $58.86 \u2014 no positions, no resting orders. Today's shortlist is all high-dollar names ($30 HPQ is the cheapest underlying, 1 share = $30 stub with no edge) and every spread here is $500\u2013$1,000 wide (ANET 170/160 and AVGO 300/290 both need ~$1,000 and ~$500 of collateral respectively); a cash-secured put on even HPQ needs $3,000. Funded to ~$2,500 I'd want, in order: (1) PANW Dec-31 345/335 put credit spread \u2014 strongest trend in the group, 12% below spot, earnings Feb-16 well clear, but quotes are wide ($8.85\u00d712.51 / $6.91\u00d711.06) so fill is uncertain; ~$1,000 risk per contract, 1 contract; (2) GOOGL Dec-31 290/300 call debit spread, ~$4.00 mid debit (~$400 risk), IV only ~35% which is the cheapest optionality on the board, earnings Feb-3 outside the window; (3) TSM Dec-31 325/315 put credit spread, ~$1.00 credit mid on a $1,000-wide, 11% below spot \u2014 but note TSM earnings Jan-14 sits outside a Dec-31 expiry, so this one is clean. Avoid premium in MU (earnings Dec-17, 17 days out, IV ~90%) and AVGO (earnings Dec-9, 9 days out, IV ~75%) \u2014 those IVs are event premium, not opportunity. All spreads need options Level 3; confirm approval before sizing.",
+    "no_trade_reason": "Twenty-third straight session with nothing placeable at $58.86. The cheapest shortlist underlyings are NIO ($2.67) and PARA ($2.76) \u2014 21 NIO shares is a $56 stub with earnings tonight and no edge, and PARA's only listed call has no quote at all; every credit spread here needs $100\u2013$1,000 of collateral (SOFI 12.5/11.5 Dec-31 is the narrowest at ~$100 width, ~$18 credit mid, still ~$82 more than the account has), and the cheapest cash-secured put (F Dec-31 $11) needs $1,100. Funded to ~$2,500 I'd want, in order: (1) SOFI Dec-31 12.5/11.5 put credit spread, ~$0.17 credit mid on a $100-wide, 9% below spot, earnings Jan-29 clear of expiry \u2014 risk ~$83/contract, 3\u20134 contracts; (2) HOOD Dec-31 63/60 put credit spread, ~$0.40 credit mid, 18% below spot with IV ~70% and earnings Feb-10 outside the window, ~$260 risk; (3) DVN Jan-08 46/49 call debit spread, ~$0.80 mid debit (~$80 risk) to ride the energy breakout with earnings Feb-16 well clear. All three need options Level 3 (spreads) \u2014 confirm approval before sizing. Unchanged from yesterday's conclusion; only the shortlist rotated from semis to energy/fintech.",
     "refused": false,
     "scan": {
       "focus": [
-        "AVGO",
-        "MU",
-        "PANW",
-        "DELL",
-        "GOOGL",
-        "SHOP",
-        "WDAY",
-        "HPQ",
-        "NVDA",
-        "TSM",
-        "MRNA",
-        "ANET"
+        "COIN",
+        "HOOD",
+        "PLTR",
+        "PARA",
+        "NIO",
+        "SNAP",
+        "SOFI",
+        "USO",
+        "XLE",
+        "DVN",
+        "SMCI",
+        "F"
       ],
-      "focus_read": "Semis and AI-adjacent names are showing big moves (AVGO, MU, TSM, PANW, GOOGL, DELL up strong; NVDA, ADBE, WDAY, SHOP down hard), suggesting active options opportunities with elevated IV. Small account so focusing on cheaper-premium, high-conviction momentum/reversal names.",
+      "focus_read": "Small account ($59) needs cheap, liquid, high-IV underlyings for defined-risk plays. Energy complex is strongly green (oil/gas names), crypto/fintech momentum (COIN, HOOD, PLTR) is hot, and a few high-vol cheap tickers (PARA, NIO, SNAP, SOFI) offer affordable options given tiny buying power.",
       "universe_scanned": 272
     }
   }
