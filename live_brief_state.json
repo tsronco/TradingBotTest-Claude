@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-01T14:41:59Z",
-    "runs": 57
+    "last_run_at": "2026-12-02T14:41:50Z",
+    "runs": 58
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-01",
-    "generated_at": "2026-12-01T14:41:59Z",
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T14:41:50Z",
     "held": [],
     "ideas": [],
-    "market_read": "Risk-on bounce continues: energy leads (XLE +6.3% w/w, USO +7.3%, DVN +9.7%), and the beaten-up fintech/crypto complex is rallying off lows (HOOD +8.6%, PLTR +9.4%, SOFI +4.8%) \u2014 but COIN, HOOD, SOFI and SMCI are all still 45\u201360% below 52-week highs, so this is a bounce inside a downtrend with IV still fat (COIN ~79%, HOOD ~70%, SMCI ~90%). NIO reports today, so anything there is an event trade, not a premium trade. For this account the tape is academic: $58.86 of cash and options buying power, no positions, no resting orders.",
+    "market_read": "Bounce-in-downtrend continues in high-beta tech: NET +12.3% w/w and ZS +6.6% are pressing 52-week highs, INTC +9.4% and AMD +10.7% are snapping back, while NVDA (-25.5% 1m) and MDB (-7.4% w/w, gapped post-earnings) stay broken. IV is still fat across the shortlist (AMAT ~63%, AMD ~68%, OKTA ~66%, NET ~66%), which would make 30-day put credit spreads attractive \u2014 if there were collateral. For this account the tape is academic: $58.86 cash, $58.86 options buying power, no positions, no resting orders.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Twenty-third straight session with nothing placeable at $58.86. The cheapest shortlist underlyings are NIO ($2.67) and PARA ($2.76) \u2014 21 NIO shares is a $56 stub with earnings tonight and no edge, and PARA's only listed call has no quote at all; every credit spread here needs $100\u2013$1,000 of collateral (SOFI 12.5/11.5 Dec-31 is the narrowest at ~$100 width, ~$18 credit mid, still ~$82 more than the account has), and the cheapest cash-secured put (F Dec-31 $11) needs $1,100. Funded to ~$2,500 I'd want, in order: (1) SOFI Dec-31 12.5/11.5 put credit spread, ~$0.17 credit mid on a $100-wide, 9% below spot, earnings Jan-29 clear of expiry \u2014 risk ~$83/contract, 3\u20134 contracts; (2) HOOD Dec-31 63/60 put credit spread, ~$0.40 credit mid, 18% below spot with IV ~70% and earnings Feb-10 outside the window, ~$260 risk; (3) DVN Jan-08 46/49 call debit spread, ~$0.80 mid debit (~$80 risk) to ride the energy breakout with earnings Feb-16 well clear. All three need options Level 3 (spreads) \u2014 confirm approval before sizing. Unchanged from yesterday's conclusion; only the shortlist rotated from semis to energy/fintech.",
+    "no_trade_reason": "Twenty-fourth straight session with nothing placeable at $58.86. Today's shortlist is all high-priced names \u2014 the cheapest 5-wide put credit spread (NVDA Dec-31 135/130, ~$1.05 credit mid) still needs ~$395 of collateral, AMAT/AMD/NET/MDB/ZS spreads need $500 or more, and the cheapest cash-secured put would be F Dec-31 $12 at $1,200; outright long calls that fit (SNAP Dec-31 $7.50 at ~$0.065, F Dec-31 $13 at ~$0.15) are lottery tickets on wide quotes with no edge, so I'm not recommending them. Funded to ~$2,500 I'd want, in order: (1) NVDA Jan-08 135/130 put credit spread, ~$1.11 credit mid on a $500-wide, 10% below spot with earnings Feb-24 well clear of expiry and the tightest quotes in the book \u2014 ~$389 risk, 1\u20132 contracts; (2) AMAT Dec-31 300/290 put credit spread, ~$2.4 credit mid, 11% below spot, IV ~63%, earnings Feb-11 outside the window \u2014 ~$760 risk, but note the bid/ask is wide so fills are uncertain; (3) INTC Jan-15 62.5/67.5 call debit spread, ~$1.67 mid debit (~$167 risk) to ride the 20d-average breakout, though earnings Jan-28 land after expiry. All three need options Level 3 (spreads) \u2014 confirm approval before sizing. Same conclusion as yesterday; only the shortlist rotated from energy/fintech back to semis and software.",
     "refused": false,
     "scan": {
       "focus": [
-        "COIN",
-        "HOOD",
-        "PLTR",
-        "PARA",
-        "NIO",
+        "MDB",
+        "OKTA",
+        "ZS",
+        "NET",
+        "NVDA",
+        "AMD",
+        "INTC",
+        "F",
         "SNAP",
-        "SOFI",
-        "USO",
-        "XLE",
-        "DVN",
-        "SMCI",
-        "F"
+        "PARA",
+        "AMAT",
+        "DDOG"
       ],
-      "focus_read": "Small account ($59) needs cheap, liquid, high-IV underlyings for defined-risk plays. Energy complex is strongly green (oil/gas names), crypto/fintech momentum (COIN, HOOD, PLTR) is hot, and a few high-vol cheap tickers (PARA, NIO, SNAP, SOFI) offer affordable options given tiny buying power.",
+      "focus_read": "Small account (~$59) needs cheap, liquid, high-IV names for defined-risk options plays. MDB's huge gap-down, OKTA/ZS/NET post-earnings selloffs, and beaten-down mega-cap tech (NVDA, AMD, INTC) offer the best volatility setups; also watching cheap underlyings like F, SNAP, NIO for affordable contracts.",
       "universe_scanned": 272
     }
   }
