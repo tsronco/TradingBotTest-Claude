@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-03T14:42:02Z",
-    "runs": 59
+    "last_run_at": "2026-12-04T14:42:00Z",
+    "runs": 60
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-03",
-    "generated_at": "2026-12-03T14:42:02Z",
+    "date": "2026-12-04",
+    "generated_at": "2026-12-04T14:42:00Z",
     "held": [],
     "ideas": [],
-    "market_read": "Violent dispersion this morning: the security/infra complex is making new 52-week highs (PANW +30.8% w/w, ZS +31.1%, NET +31.0%, OKTA +17.8%, FTNT +22.7%, DELL +28.1%) while CRM (-12.8% w/w, -35% from highs), NOW (-7.7%), COIN (at a 52-week low, 98.36) and HOOD get sold. IV is fat everywhere (COIN ~83%, PANW ~65%, ZS ~63%, OKTA ~67%), which is exactly the tape for 30-day defined-risk credit spreads \u2014 and exactly the tape this account cannot participate in with $58.86. No positions, no resting orders, nothing to manage.",
+    "market_read": "Semis/AI are still being hit \u2014 NVDA 139.21 (-30% in a month, -41.7% from highs), ORCL 99.62 at a fresh 52-week low, ARM -36% in 3m \u2014 while AMD (+6.2% w/w) and MU (+11.4% w/w) bounce. IV is rich across the board (ORCL ~84%, ARM ~85%, MU ~78%, AMD ~70%), which is textbook 30-day credit-spread tape. The account has $58.86 and no positions or resting orders, so none of it is reachable today.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Twenty-fifth straight session with nothing placeable at $58.86 of cash/options buying power. The cheapest structure on today's shortlist is a COIN Dec-31 85/80 put credit spread (~$1.09 credit mid on a $5 wide) needing ~$391 of collateral; CRM 155/150 Jan-15 needs ~$404; everything in PANW/ZS/NET/DELL is $500\u2013$1,000+, and the cheapest cash-secured put in the book (COIN Dec-31 $80) would tie up $8,000. Funded to ~$2,500 I'd want, in order: (1) COIN Jan-08 85/80 put credit spread, ~$1.44 credit mid, 14% below a spot that is already at its 52-week low with IV ~85% and earnings Feb-11 clear of expiry \u2014 ~$356 risk per contract; (2) CRM Jan-15 155/150 put credit spread, ~$1.00 credit mid, 10% below spot, earnings just passed (Feb-24 next) so no event in the window \u2014 ~$400 risk, tight quotes; (3) FTNT Dec-31 150/145 put credit spread, ~$0.95 credit mid, 9% below spot into a +25%-vs-20d-average breakout, though the bid/ask is wide ($2.23/$4.99) and fills are uncertain. All three need options Level 3 (spreads) \u2014 confirm approval before sizing. Same conclusion as yesterday; only the focus rotated from semis to the security/software earnings cluster.",
+    "no_trade_reason": "Twenty-sixth straight session with nothing placeable at $58.86 of cash/options buying power \u2014 the cheapest defined-risk structure on today's shortlist still needs ~5x the account. Cheapest real candidates: an ORCL Jan-08 90/85 put credit spread (~$1.45 credit mid, ~10% below a spot already at a 52-week low) needs ~$355 collateral but straddles Dec-14 earnings, so I'd prefer the Dec-31 90/85 (~$1.73 credit mid, ~$327 risk) only if you accept that it also sits before earnings \u2014 in practice I'd wait; an AMD Dec-31 400/385 put credit spread is ~$1,200+ wide-risk; the cheapest cash-secured put in the book (SNAP Dec-31 $5.50) still ties up $550. Funded to ~$2,500 I'd want, in order: (1) ARM Jan-08 145/140 put credit spread, ~$1.37 credit mid, 14% below spot with IV ~85% and earnings Feb-3 clear of expiry, ~$363 risk; (2) ORCL Jan-08 90/85 put credit spread, ~$1.45 credit mid, only if sized small since Dec-14 earnings are inside the window, ~$355 risk; (3) AMD Dec-31 400/390 put credit spread, ~$1.6 credit mid, 11% below spot, earnings Feb-2 clear, ~$840 risk but quotes are wide. All need options Level 3 (spreads) \u2014 confirm approval before sizing. Same conclusion as yesterday; only the focus rotated back from security/software to semis.",
     "refused": false,
     "scan": {
       "focus": [
-        "PANW",
-        "ZS",
-        "NET",
-        "OKTA",
-        "FTNT",
-        "CRM",
-        "NOW",
-        "COIN",
-        "HOOD",
-        "DELL",
-        "CSCO",
-        "MRNA"
+        "NVDA",
+        "AMD",
+        "INTC",
+        "ORCL",
+        "DOCU",
+        "SMCI",
+        "ARM",
+        "MU",
+        "F",
+        "SNAP",
+        "SOFI",
+        "RIVN"
       ],
-      "focus_read": "Huge dispersion today: a cluster of security/software names (PANW, ZS, NET, OKTA, FTNT, DELL, CSCO, IBM) are ripping on earnings/guidance while CRM, NOW, COIN, HOOD, ABT, MRNA are getting crushed \u2014 lots of post-earnings vol to trade defined-risk options around. Small account (~$59) so focusing on cheap-premium, high-IV names with clear directional catalysts.",
+      "focus_read": "Big semiconductor/AI selloff (NVDA, AMD, AMAT, LRCX, ORCL, ARM, MU, INTC, DELL) on heavy volume offers defined-risk vol-play setups, while DOCU is up huge on an earnings-type gap worth checking for a fade or continuation play. With only ~$59 buying power, focus is on cheap-premium, high-IV names.",
       "universe_scanned": 272
     }
   }
