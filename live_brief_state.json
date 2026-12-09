@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-08T14:41:54Z",
-    "runs": 62
+    "last_run_at": "2026-12-09T14:41:51Z",
+    "runs": 63
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-08",
-    "generated_at": "2026-12-08T14:41:54Z",
+    "date": "2026-12-09",
+    "generated_at": "2026-12-09T14:41:51Z",
     "held": [],
     "ideas": [],
-    "market_read": "Tape is split: cable/media is ripping (CHTR +19.8% on the week and +49% on the month, CMCSA +6.7% w/w) while AI-infra keeps bleeding \u2014 ORCL 96.54 is -11.6% w/w and ~1.9% off its 52w low with earnings Dec-14, SMCI -11.8% w/w, TSLA -15.9% w/w. IV is still rich where it matters (ORCL ~85-90%, SMCI ~85%, CHTR ~65-70%), which is a credit-seller's tape, but credit spreads need collateral this account does not have. With $58.86 of cash and options buying power and no positions, nothing on today's shortlist is placeable.",
+    "market_read": "Semis and AI-infra are still bleeding \u2014 NVDA 132.86 is -12.5% on the week and 5.8% off its 52w low, AMD -7.3% w/w, INTC -7.2%, while NET (+8.6% w/w, 12% above its 20d) and SNPS are the only strong trends on the board. IV is rich exactly where the pain is (AMD ~75%, MU ~85-90%, SMCI ~85-100%, NVDA ~66%), which is a credit-seller's tape \u2014 but every credit structure here needs collateral this account doesn't have. ADBE reports today and MU reports Dec-17, so two of the shortlist names carry event risk inside any January holding window.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Twenty-eighth straight session with nothing actionable: $58.86 of buying power, and the cheapest defined-risk structure on the shortlist needs ~$250-400 of collateral (a 5-wide put credit spread is $500 minus credit; even a 1-wide is ~$80-90). Single long options are also out \u2014 the cheapest reasonable contract here (e.g. SMCI Jan-08 19 put, mid ~$0.73, or T Jan-15 24 call at $0.17-0.18) is either below $58 only in junk strikes with no thesis, or a pure lottery ticket I won't recommend with 100% of the account. Change from yesterday: I've dropped the ORCL put-spread idea entirely \u2014 spot is at 96.5 with earnings in 6 days and IV ~85-90%; selling puts into that event is not a starter trade. Funded to ~$2,500 I'd want, best first: (1) CHTR Jan-15 145/150 put credit spread, ~20% below spot, mid credit ~$1.0-1.2, ~$390 net risk, earnings Jan-29 clear of expiry, riding the strongest trend on the board \u2014 but note CHTR quotes are very wide (bid/ask 2.22/3.72 on the 145), so fills are uncertain and I'd work the mid; (2) DASH Jan-15 150/145 put credit spread, ~13% below spot, mid credit ~$0.85, ~$415 risk, earnings Feb-17 clear and the chain is the tightest here (1.43/2.55 and 2.27/3.41); (3) CMCSA Jan-15 25 cash-secured put, ~7% below spot, mid ~$0.52, $2,500 collateral and earnings Jan-28 after expiry \u2014 only if funded to ~$3k. All spreads need options Level 3; the CSP needs Level 2 (cash-secured). Until there's roughly $400+ of options buying power, the honest answer stays: fund the account or sit out.",
+    "no_trade_reason": "Twenty-ninth straight session with nothing placeable: $58.86 of cash/options buying power, no positions, no resting orders. The cheapest defined-risk structure on today's shortlist still needs far more \u2014 a 1-point SOFI Jan-08 12/11.5 put spread is ~$50 collateral minus credit but the chain is too wide there to get a real fill, and every other spread (SMCI 1-wide ~$75, INTC 1-wide ~$90, NVDA/AMD/MU 5-wide $500) is out of reach; cash-secured puts need $1,150 (SOFI 11.5) to $60,000 (MU). Long single options that fit under $58 are junk-strike lottery tickets (SNAP Jan-08 4.5 put at $0.03-0.08, SNAP Jan-15 6 call ~$0.17) and I won't put 100% of the account in one. Unchanged from yesterday in substance, but the shortlist rotated off CHTR/DASH/ORCL to semis; funded to ~$2,500 I'd want, best first: (1) AMD Jan-15 370/360 put credit spread \u2014 13% below spot, IV ~75%, earnings Feb-2 clear of expiry, ~$1,000 risk less ~$250-300 credit, so size it as the whole account at $2,500; (2) SOFI Jan-15 12 cash-secured put, mid ~$0.44, $1,200 collateral, earnings Jan-29 after expiry, ~3.7% yield on collateral in 37 days; (3) INTC Jan-15 52.5/50 put credit spread, ~6.5% below spot with IV ~73%, ~$250 risk \u2014 the only one that fits a $400-ish account. Spreads need options Level 3; the CSP needs Level 2. Until there's roughly $300+ of options buying power, the honest answer stays: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "CMCSA",
-        "CHTR",
-        "T",
-        "DASH",
-        "TSLA",
-        "NOW",
-        "INTU",
-        "UNH",
-        "MSFT",
-        "ORCL",
-        "WBD",
-        "SMCI"
+        "MU",
+        "COIN",
+        "SMCI",
+        "SNPS",
+        "NVDA",
+        "AMD",
+        "NET",
+        "ADBE",
+        "SOFI",
+        "INTC",
+        "SNAP",
+        "PARA"
       ],
-      "focus_read": "Small account ($58 equity) so I need cheap, liquid, high-IV underliers for defined-risk options (debit spreads/single long options with small premium). CMCSA and CHTR are gapping huge on M&A/news, T is down 4% on news, DASH down 4% - these offer volatility. Low-priced names like T, CMCSA give cheap contracts suitable for tiny account.",
+      "focus_read": "Small account ($58 BP) so I need cheap, liquid, high-IV names for defined-risk single-contract plays. Notable movers: MU earnings pop (+5.8%), SNPS huge gap (+6%), COIN surge (+8%), SMCI (+5.3%), NVDA/semis strength, ADBE/NET/MSFT weak, and cheap beaten-down tickers like NIO, LCID, SNAP, PARA that offer affordable options.",
       "universe_scanned": 272
     }
   }
