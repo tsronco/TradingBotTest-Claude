@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-10T14:41:58Z",
-    "runs": 64
+    "last_run_at": "2026-12-11T14:41:43Z",
+    "runs": 65
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-10",
-    "generated_at": "2026-12-10T14:41:58Z",
+    "date": "2026-12-11",
+    "generated_at": "2026-12-11T14:41:43Z",
     "held": [],
     "ideas": [],
-    "market_read": "Semis have flipped from bleeding to bid: AVGO +6.8% and MU +4.6% lead the tape on AI-capex enthusiasm, with NVDA still the broken one (132.16, -12% w/w, 5% off its 52w low and 10.7% under its 20d). IV stays rich where the damage is \u2014 MU ~85%, ORCL ~90%, NVDA ~62%, AVGO ~54% \u2014 a credit-seller's tape that this account has no collateral for. Two events sit inside any January window: ORCL reports Dec-14 (4 days) and MU Dec-17 (7 days).",
+    "market_read": "Energy is being sold hard again \u2014 XLE -5.4% on the week, XOP -6.5%, SLB/HAL/DVN all down 4-6% today on the oil slide \u2014 while airlines and cruise are bid (UAL +1.8% w/w, CCL +4.6% and +34% in 3 months). DELL is the washout: -15% on the week, -48.7% from its 52w high, with Jan IV ~80%. None of that is reachable with $58.86: the cheapest tickets on the shortlist are a NIO Jan 3-strike call (~$0.10-0.13) and AAL Jan-15 10 put (~$0.10), and I won't put the whole account in one lottery contract.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Thirtieth straight session with nothing placeable: $58.86 cash and options buying power, no positions, no resting orders. Every structure on today's shortlist is out of reach \u2014 narrowest credit spreads are SOFI Jan-08 13/12.5 (~$50 collateral less ~$0.18 credit, but that's 85% of the account in one trade on a wide quote) and RIVN 1-wide (~$100); cash-secured puts run $1,250 (SOFI 12.5) to $66,000 (MU 660); the only options under $59 are junk tickets like NIO Jan-08 2.5 calls (~$0.14 mid, a coin flip on a name 26% lower in a month) or LCID Jan-15 3 calls (~$0.21), and I won't put the whole account in one lottery contract. Funded to ~$2,500 I'd want, best first: (1) AVGO Jan-15 300/290 put credit spread \u2014 11-14% below spot at 338, IV ~54%, earnings reported yesterday so the January window is event-free, ~$1,000 risk less ~$200 credit (mid 7.12 / 5.13); (2) SOFI Jan-15 13 cash-secured put, mid $0.64, $1,300 collateral, earnings Jan-29 after expiry, ~4.9% yield in 36 days; (3) a smaller-account version: SNOW Jan-08 260/255 put credit spread, ~13% below spot with IV ~60%, ~$500 risk less ~$75 credit \u2014 the only one that fits a ~$600 account. Spreads need options Level 3; the CSP needs Level 2. Until there's roughly $300+ of options buying power, the honest answer stays: fund the account or sit out.",
+    "no_trade_reason": "Thirty-first straight session with nothing placeable: $58.86 cash and options buying power, no positions, no resting orders. Every structure here is out of reach \u2014 the narrowest credit spreads on the shortlist are AAL Jan-08 11/10.5 (~$50 collateral for ~$0.05 of credit after wide quotes, i.e. 85% of the account risked for pennies) and LI Jan-22 10.5/10 (~$50 risk, quotes 0.20x0.56 \u2014 fill is a guess); cash-secured puts run $1,000 (AAL 10) to $9,300 (UAL 93); long DELL calls are $2,200-3,300 a contract. The only sub-$59 options are junk tickets: NIO270115C00003000 at ~$0.125 mid or AAL270115P00010000 at ~$0.10 \u2014 single-contract coin flips. Funded to ~$2,500 I'd want, best first: (1) XLE Jan-15 55/54 put credit spread, ~8% below spot with IV ~31% and no earnings risk in an ETF \u2014 ~$100 risk less ~$0.20 credit, scalable to 5-10 spreads (~$800 risk) for ~20% on collateral; (2) UAL Jan-15 95/92.5 put credit spread, 12% below spot, expires 11 days before Jan-26 earnings \u2014 ~$250 risk less ~$0.60 credit; (3) CCL Jan-15 26 cash-secured put at ~$0.41 mid, $2,600 collateral \u2014 but note CCL reports Dec-18, inside the window, so that one is an earnings trade, not a quiet one. Spreads need options Level 3, the CSP Level 2. Until there's roughly $300+ of options buying power, the honest answer stays: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "AVGO",
-        "MU",
-        "ORCL",
-        "NVDA",
-        "SOFI",
-        "RIVN",
+        "XLE",
+        "XOP",
+        "DELL",
+        "UAL",
+        "LUV",
+        "DVN",
+        "SLB",
+        "HAL",
         "NIO",
-        "LCID",
-        "PFE",
-        "WBD",
-        "SNOW",
-        "CAT"
+        "LI",
+        "AAL",
+        "CCL"
       ],
-      "focus_read": "Semis dominate the tape today: AVGO (+6.8%) and MU (+4.6%) are the standout movers on big volume, with NVDA/AMD/ORCL also active amid AI-capex enthusiasm. Given tiny account size (~$59), I'll focus on cheap, liquid, high-IV names where small defined-risk option plays make sense.",
+      "focus_read": "Energy complex is getting crushed (XOM, CVX, OXY, SLB, COP, EOG, HAL, BP, SHEL, VLO, PSX, DVN all down 4-6%) likely on oil price drop - worth checking XLE/XOP for a bounce or continuation play. Meanwhile travel/airlines are ripping (UAL, DAL, LUV, AAL, RCL) and DELL got crushed -8.6% post-earnings, with small-cap low-price names (NIO, LI, BIDU) showing big moves too. With tiny account size (~$59), I need cheap underlyings/options - focusing on lower-priced liquid names with big moves.",
       "universe_scanned": 272
     }
   }
