@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-14T14:41:51Z",
-    "runs": 66
+    "last_run_at": "2026-12-15T14:41:50Z",
+    "runs": 67
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-14",
-    "generated_at": "2026-12-14T14:41:51Z",
+    "date": "2026-12-15",
+    "generated_at": "2026-12-15T14:41:50Z",
     "held": [],
     "ideas": [],
-    "market_read": "Semis and AI software are ripping \u2014 AVGO +16.5% on the week, MU +16.8% into Dec-17 earnings, MRVL +7.8%, ORCL +8.6% and reporting today \u2014 while BA (-7.9% w/w, at its 52-week low) and BMY (-15.5% w/w) are being dumped on bad news. NVDA is the outlier, -22% in a month and sitting 3% off its 52w low. None of it is reachable: the account has $58.86 of cash and options buying power, no positions, no open orders.",
+    "market_read": "Semis stayed bid \u2014 AVGO +14.6% on the week at $356.76, MU +15.2% into Wednesday's (Dec-17) earnings, ARM +5.9% and MRVL +4.8%; ORCL held its earnings pop at $107.86 (+11.6% w/w). The soft side is EM and defensives: EWZ $28.93 and FXI $30.44 are both within ~1% of 52-week lows, PFE -6% on the week. For this account none of it changes the arithmetic: $58.86 of cash and options buying power, no positions, no resting orders.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Thirty-second straight session with nothing placeable: $58.86 of cash/options buying power against a shortlist whose cheapest defined-risk structure still needs multiples of that. The narrowest credit spread here is CMG Jan-22 34/33 (~$100 collateral less ~$0.20 credit, and quotes are 0.25x0.64 \u2014 the fill is a guess); every other spread on the list is $500 width (ANET, AVGO, NET, ORCL) or $500-1,000 (MU, TSLA), and cash-secured puts run $3,300 (CMG 33) to $75,000 (MU 750). The only sub-$59 single options are CMG270115P00032500 (~$0.175 mid) and BMY270108C00058000 (0.01x0.87, unquotable) \u2014 one-contract coin flips I won't put 30-100% of the account into. Funded to ~$2,500 I'd want, best first: (1) CMG Jan-22 35/33 put credit spread \u2014 7-13% below the $37.84 spot, IV ~38%, earnings Feb-2 safely outside the window; ~$200 risk per spread less ~$0.35 credit, 5 spreads \u2248 $830 risk for ~20% on collateral; (2) AVGO Jan-08 320/310 put credit spread, 12% below spot with IV ~57% and earnings five days behind it, ~$1,000 risk less ~$1.20 credit for one spread; (3) ANET Jan-15 180/175 put credit spread, 11% below spot, IV ~63%, no earnings until Feb-9 \u2014 ~$500 risk less ~$1.40 credit. Spreads need options Level 3; a CSP needs Level 2. I'd avoid MU and ORCL entirely this week \u2014 MU reports Dec-17 and ORCL reports today, so any position there is an earnings bet, not a quiet one. Until there's roughly $300+ of options buying power, the answer stays: fund the account or sit out.",
+    "no_trade_reason": "Thirty-third straight session with nothing placeable: $58.86 of buying power versus a shortlist where the narrowest defined-risk structure is a $5-wide spread (ARM, AVGO, NET, ORCL \u2248 $500 collateral) and cash-secured puts start around $2,500 (PFE 25) and run to $61,500 (MU 615). No single long option on today's chains sits under $59 with a quote I'd trust \u2014 the sub-$0.59 contracts here (FXI270108C00032000 0.03x0.16, PFE270108C00029000 0.07x0.18) are lottery tickets that would be 10-30% of the account on a wide quote. Funded to ~$2,500 I'd want, best first: (1) FXI Jan-22 29/28 put credit spread \u2014 $100 collateral per spread, ~$0.18-0.20 credit, 5% below a spot already at its 52-week low, no earnings risk in an ETF; ~$410 risk for 5 spreads; (2) AVGO Jan-08 320/310 put credit spread, 10% below spot with IV ~58% and earnings six days behind it, ~$1,000 risk less ~$1.40 credit for one spread; (3) TSLA Jan-15 320/315 put credit spread, 15% below spot, IV ~55%, earnings Jan-27 outside the window \u2014 ~$500 risk less ~$0.45 credit. Spreads need options Level 3; a CSP needs Level 2. I'd still avoid MU this week \u2014 it reports Dec-17, so anything there is an earnings bet, not a quiet one. Until there's roughly $300+ of options buying power, the answer stays: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "AVGO",
-        "MRVL",
-        "MU",
-        "ANET",
-        "DDOG",
         "ORCL",
+        "PARA",
+        "ARM",
+        "MRVL",
+        "NXPI",
+        "PFE",
+        "EWZ",
+        "FXI",
         "NET",
         "TSLA",
-        "BA",
-        "BMY",
-        "CMG",
-        "NVDA"
+        "MU",
+        "AVGO"
       ],
-      "focus_read": "Big mover day in semis/software on AI enthusiasm (AVGO, MRVL, MU, ANET, DDOG, ORCL, NET, TSLA) while BA and BMY are sharply down on bad news \u2014 good setups for defined-risk directional plays given small account size and liquidity needs cheap underlyings/options.",
+      "focus_read": "ORCL is up 10% on huge volume (earnings-driven breakout), PARA is down 20% in a crash, and there's broad semiconductor strength (ARM, MRVL, NXPI, AVGO, MU) alongside notable weakness in EEM/FXI/EWZ/PFE. Small account requires cheap, liquid, defined-risk option setups, so focusing on high-IV movers with clear catalysts.",
       "universe_scanned": 272
     }
   }
