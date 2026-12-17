@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-16T14:41:45Z",
-    "runs": 68
+    "last_run_at": "2026-12-17T14:41:51Z",
+    "runs": 69
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-16",
-    "generated_at": "2026-12-16T14:41:45Z",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-17T14:41:51Z",
     "held": [],
     "ideas": [],
-    "market_read": "Semis are mixed under the surface \u2014 AMD flat on the week but -13% on the month at $438, NVDA keeps bleeding (-7.3% w/w, -12% vs its 20d, $123.10 and within 3% of the 52-week low), while CSCO (+28% on the month) and ORCL (+14.8% on the week post-earnings) carry the tape. ACN reports tomorrow (Dec-17) after a -9.5% week \u2014 its Jan IVs near 58% are an earnings bid, not an opportunity for this account. For a $58.86 account none of that changes the arithmetic: cash and options buying power are both $58.86, no positions, no resting orders.",
+    "market_read": "Melt-up in the beaten-down semis/tech complex: AMD +17.8% on the week to $478.66, ORCL +22% to $117.95, INTC +6.5% to $56.69, NVDA +5.9% but still -44% from its high; MRNA and PLTR are the momentum leaders. IVs are rich across the board (AMD ~72%, HOOD ~73%, MRNA ~95%, SMCI ~85%), which is a premium-seller's tape \u2014 but this account has $58.86 in cash and options buying power, no positions and no resting orders. Nothing on these chains is placeable at that size, so today is a watch-only day again.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Thirty-fourth straight session with nothing placeable: $58.86 of buying power versus a shortlist whose cheapest defined-risk structure is a $5-wide put spread (~$500 collateral in CSCO/ORCL/INTC) and whose cheapest cash-secured put is PFE Jan-22 23 at $2,300 collateral. The only single options under $59 on today's chains are junk quotes \u2014 SNAP270122P00004500 at 0.01x0.17 and AAL270115P00010000 at 0.09x0.15 are 15-30% of the account on an untrustworthy spread, and even one share of the cheapest name (SNAP $5.34) is a position too small to matter. Funded to ~$2,500 I'd want, best first: (1) INTC Jan-22 47/46 put credit spread \u2014 $100 collateral per spread, ~$0.25 mid credit, strike 13% below spot with earnings Jan-28 safely outside the window, 5 spreads \u2248 $375 risk; (2) CSCO Jan-22 110/107 put credit spread, ~9% below a strongly trending spot, IV ~45%, earnings Feb-10 outside the window, ~$300 risk less ~$0.65 credit; (3) PFE Jan-22 25 cash-secured put, $2,500 collateral, ~$0.53 mid for ~2.1% on collateral in 37 days, earnings Feb-02 outside. Spreads need options Level 3; the CSP needs Level 2. I'd avoid ACN entirely this week \u2014 it reports Dec-17, so any January structure there is an earnings bet. Until there's roughly $300+ of options buying power, the answer stays: fund the account or sit out.",
+    "no_trade_reason": "Thirty-fifth straight session with nothing actionable: $58.86 of buying power against a shortlist whose cheapest defined-risk structure is a $1-wide put spread (~$100 collateral, and only SOFI/F/RIVN/SNAP have $0.50\u2013$1 strike spacing, with credits too thin to be worth the spread) and whose cheapest cash-secured put is SNAP Jan-15 $5 at $500 collateral. The only options under $59 on today's chains \u2014 SNAP270115P00005000 at 0.10x0.17, SNAP270129C00006000 at 0.16x0.22, F270122C00012500 at 0.16x0.22 \u2014 are 20\u201335% of the account on wide, untrustworthy quotes, and one share of SNAP at $5.44 is too small to matter. Funded to ~$2,500 I'd want, best first: (1) INTC Jan-22 52/51 put credit spread, ~8% below spot with earnings Jan-28 just outside, ~$100 collateral per spread and ~$0.30 mid credit, 5 spreads \u2248 $350 risk; (2) HOOD Jan-22 58/55 put credit spread \u2014 IV 72%, strike 15% below spot after a 43% three-month washout, ~$300 risk less ~$0.80 credit, earnings Feb-10 outside; (3) F Jan-22 $11 cash-secured put, $1,100 collateral, ~$0.33 mid for ~3% on collateral in 36 days with earnings Feb-10 outside. Credit spreads need options Level 3; the cash-secured put needs Level 2. Until there's roughly $300+ of options buying power, the answer stays: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "INTC",
-        "AMD",
-        "SMCI",
-        "F",
-        "SNAP",
-        "PFE",
-        "DIS",
-        "ACN",
-        "CSCO",
-        "AAL",
         "NVDA",
-        "ORCL"
+        "AMD",
+        "INTC",
+        "ORCL",
+        "MRNA",
+        "SOFI",
+        "F",
+        "SMCI",
+        "PLTR",
+        "HOOD",
+        "SNAP",
+        "RIVN"
       ],
-      "focus_read": "Strong semiconductor/AI-driven rally (AMD, ARM, MU, LRCX, KLAC, INTC, AMAT, MCHP) on big volume gaps, while DIS and ACN show sharp earnings-driven breakdowns. Given tiny account size (~$59), I'll focus on cheap-underlying or liquid names where defined-risk small option trades are feasible.",
+      "focus_read": "Big semis/tech rally led by NVDA, AMD, ORCL, INTC, MRNA with huge % moves - strong momentum and volatility for cheap defined-risk options plays given tiny account size. Focusing on high-volume, high-IV movers where small premium can control contracts within $58 buying power.",
       "universe_scanned": 272
     }
   }
