@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-21T14:42:07Z",
-    "runs": 71
+    "last_run_at": "2026-12-22T14:41:57Z",
+    "runs": 72
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-21",
-    "generated_at": "2026-12-21T14:42:07Z",
+    "date": "2026-12-22",
+    "generated_at": "2026-12-22T14:41:57Z",
     "held": [],
     "ideas": [],
-    "market_read": "Risk-on tape into the holiday week: GOOGL +4% and now +10.4% on the week, RBLX +6% (+63% on the month), PLTR tagging a 52-week high at $210, and the cheap EV/consumer names (LCID +17% w/w, RIVN +10.6%, F +4.8%) all bid; TGT is the lone laggard, -4% vs its 20-day. None of that is actionable here: the account is $58.86 of cash and options buying power, no positions, no resting orders.",
+    "market_read": "Today's tape is the mirror image of yesterday's: semis are the whole story \u2014 the scan flags AMD, AMAT, LRCX, MRVL, NVDA, KLAC down 4-7% on sector guidance fear, while energy (CVX +8.6% on the week) is bid. Despite the one-day drop, the one-month trend in the group is still positive (AVGO +26%, MRVL +32%, ORCL +16%) and 25-35 DTE IVs are rich (AMAT 61%, MRVL 66%, NVDA 52%) \u2014 a genuinely good premium-selling tape. None of it is reachable: the account is $58.86 cash / $58.86 options buying power, no positions, no resting orders.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Thirty-seventh straight watch-only session \u2014 $58.86 buys nothing on today's shortlist. The cheapest defined-risk structure available is a $0.50-wide put spread in F or SOFI (~$50 collateral less credit) and that is literally the entire account on one trade with ~$10-15 of credit at stake, so it fails any sizing test; every cash-secured put here needs $250 (NIO Jan-15 $2.50) to $1,100+ of collateral. The only options under $59 outright (F270115P00010500 at 0.01x0.04, SNAP270115P00005000 at 0.02x0.03, LYFT270115P00012500 at 0.01x0.14) are junk-delta lottery tickets on quotes 2-4x wide, and 4 shares of F at $12.13 is noise. Funded to ~$2,500 I'd want, best first: (1) SOFI Jan-29 11.5/11 put credit spread \u2014 IV 62%/65%, short strike 13% under spot after a 23% three-month washout, but note earnings Jan-29 land ON that expiry so I'd use Jan-22 12/11.5 instead (~$0.08 mid credit, ~$42 risk per spread, 5 spreads \u2248 $210); (2) F Jan-22 $11 cash-secured put at ~$0.135 mid \u2014 $1,100 collateral, 1.2% in 32 days, earnings Feb-10 well clear; (3) GOOGL Jan-15 300/310 call spread at ~$3.60 debit ($360 risk) to ride the +10% week with defined risk before the Feb-3 print \u2014 one spread max. Credit/debit spreads need options Level 3; the cash-secured put needs Level 2. Until there's roughly $300+ of options buying power, the answer stays: fund the account or sit out.",
+    "no_trade_reason": "Thirty-eighth straight watch-only session \u2014 $58.86 cannot place anything on today's shortlist. The cheapest structure in this universe is a 5-wide put credit spread (e.g. AMAT Jan-15 260/255, ~$1.00 mid credit, ~$400 collateral) and every cash-secured put needs $5,500 (CVX Jan-15 $185) to $40,000 (AMD); even the smallest outright long option here, GILD270115P00140000 at ~$0.31 mid, is a 0.05-delta lottery ticket on a 0.10x0.52 quote that would be 53% of the account. Funded to ~$2,500 I'd want, best first: (1) AVGO Jan-15 350/340 put credit spread \u2014 IV 46%, short strike 9% under spot with the name +26% on the month and earnings behind it (last print 13 days ago, next Mar-3), mid credit ~$1.65 for ~$835 risk per spread, one spread; (2) AMAT Jan-15 260/255 put credit spread at ~$1.03 mid credit, $397 risk, short strike 12% under spot and just above the $257 52-week low, no earnings until Feb-11 \u2014 two spreads \u2248 $795; (3) CVX Jan-15 $190 cash-secured put at ~$0.53 mid, but that needs $19,000 of collateral so it only works in a much larger account \u2014 in $2,500 I'd skip it. Spreads need options Level 3; cash-secured puts need Level 2. Until there's roughly $400+ of options buying power the answer stays the same: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "F",
-        "NIO",
-        "LCID",
-        "RIVN",
-        "SNAP",
-        "PLTR",
-        "RBLX",
-        "TGT",
-        "SOFI",
-        "LYFT",
-        "GOOGL",
-        "INTC"
+        "AMD",
+        "NVDA",
+        "AMAT",
+        "LRCX",
+        "MRVL",
+        "INTC",
+        "ORCL",
+        "SMH",
+        "CVX",
+        "GILD",
+        "AVGO",
+        "QQQ"
       ],
-      "focus_read": "Small account (~$59) means I need cheap, liquid, low-priced underlyings for defined-risk options plays. Big movers today: GOOGL (+4%), RBLX (+6%), NIO/LCID/RIVN/F small-caps rallying, TGT down sharply on gap, AMAT/LRCX/KLAC semis selling off hard. Focusing on cheap, high-beta names where option premiums are affordable relative to tiny buying power.",
+      "focus_read": "Heavy semiconductor selloff dominates today (AMD, AMAT, LRCX, KLAC, MRVL, NVDA, ADI, NXPI, TSM, ON all down 4-7%) likely on sector-wide guidance fears, while energy names (CVX, XOM, COP, OXY, FANG) are rallying on oil strength. Small account size means I need cheap, liquid, defined-risk options plays \u2014 focusing on the biggest movers for premium opportunities both directions.",
       "universe_scanned": 272
     }
   }
