@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-22T14:41:57Z",
-    "runs": 72
+    "last_run_at": "2026-12-23T14:41:54Z",
+    "runs": 73
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-22",
-    "generated_at": "2026-12-22T14:41:57Z",
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T14:41:54Z",
     "held": [],
     "ideas": [],
-    "market_read": "Today's tape is the mirror image of yesterday's: semis are the whole story \u2014 the scan flags AMD, AMAT, LRCX, MRVL, NVDA, KLAC down 4-7% on sector guidance fear, while energy (CVX +8.6% on the week) is bid. Despite the one-day drop, the one-month trend in the group is still positive (AVGO +26%, MRVL +32%, ORCL +16%) and 25-35 DTE IVs are rich (AMAT 61%, MRVL 66%, NVDA 52%) \u2014 a genuinely good premium-selling tape. None of it is reachable: the account is $58.86 cash / $58.86 options buying power, no positions, no resting orders.",
+    "market_read": "Quiet pre-holiday tape with a risk-on tilt in the cheap-stock cohort the scanner shortlisted for us: F +10.7% on the week, HPQ +12.7%, DKNG +10.2%, CCL +7.0% and sitting 10% off its 52w high, while INTC (-56% in 3m, IV ~61%) is the only broken name with rich premium. Nothing here changes the account's situation: $58.86 cash, $58.86 options buying power, no positions, no resting orders. Liquidity is also thinning into the holiday \u2014 several Jan-22/29 quotes in CCL, DKNG and NIO are 0.05 x 0.80 wide, so even if capital existed those fills would be unreliable.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Thirty-eighth straight watch-only session \u2014 $58.86 cannot place anything on today's shortlist. The cheapest structure in this universe is a 5-wide put credit spread (e.g. AMAT Jan-15 260/255, ~$1.00 mid credit, ~$400 collateral) and every cash-secured put needs $5,500 (CVX Jan-15 $185) to $40,000 (AMD); even the smallest outright long option here, GILD270115P00140000 at ~$0.31 mid, is a 0.05-delta lottery ticket on a 0.10x0.52 quote that would be 53% of the account. Funded to ~$2,500 I'd want, best first: (1) AVGO Jan-15 350/340 put credit spread \u2014 IV 46%, short strike 9% under spot with the name +26% on the month and earnings behind it (last print 13 days ago, next Mar-3), mid credit ~$1.65 for ~$835 risk per spread, one spread; (2) AMAT Jan-15 260/255 put credit spread at ~$1.03 mid credit, $397 risk, short strike 12% under spot and just above the $257 52-week low, no earnings until Feb-11 \u2014 two spreads \u2248 $795; (3) CVX Jan-15 $190 cash-secured put at ~$0.53 mid, but that needs $19,000 of collateral so it only works in a much larger account \u2014 in $2,500 I'd skip it. Spreads need options Level 3; cash-secured puts need Level 2. Until there's roughly $400+ of options buying power the answer stays the same: fund the account or sit out.",
+    "no_trade_reason": "Thirty-ninth straight watch-only session: $58.86 cannot place anything on today's shortlist. The cheapest credit spread here is a $0.50-wide SOFI Jan-15 12/11.5 put spread (~$0.04 mid credit, ~$46 collateral) \u2014 technically under the account's balance, but a 4-cent credit on a 5-cent-wide quote is noise after commissions, and $46 is 78% of equity on one trade, so I'm not calling it actionable; the other candidates need $400\u2013$1,200 ($5-wide HPQ 30/28 or 29/28 Jan-15 spreads ~$0.30 mid credit for ~$170 risk is the first one that's a real trade). Cash-secured puts are out of reach entirely: the cheapest is NIO Jan-15 $2.50 at $250 collateral for ~$0.13 mid. Funded to ~$2,500 I'd want, best first: (1) HPQ Jan-15 29/28 put credit spread, ~$0.25 mid credit, $75 risk per spread, short strike 9% under spot with the name +10.6% on the month and no earnings until Feb-23 \u2014 three or four spreads \u2248 $300; (2) CCL Jan-15 29/27.5 put credit spread, ~$0.19 mid credit, ~$131 risk, earnings just cleared 5 days ago and next print not until Mar-29, two spreads \u2248 $260; (3) INTC Jan-15 $57.50 long call at ~$2.85 mid (~$285 debit, defined risk) only if you want the earnings-free window before Jan-28 \u2014 61% IV makes it expensive, so it's third. Spreads need options Level 3, long calls and cash-secured puts Level 2. Until there's roughly $400+ of options buying power the answer stays the same: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "AMD",
-        "NVDA",
-        "AMAT",
-        "LRCX",
-        "MRVL",
+        "AAL",
+        "F",
         "INTC",
-        "ORCL",
-        "SMH",
-        "CVX",
-        "GILD",
-        "AVGO",
-        "QQQ"
+        "HPQ",
+        "DKNG",
+        "SOFI",
+        "NIO",
+        "WBD",
+        "PARA",
+        "CCL",
+        "KEY",
+        "HBAN"
       ],
-      "focus_read": "Heavy semiconductor selloff dominates today (AMD, AMAT, LRCX, KLAC, MRVL, NVDA, ADI, NXPI, TSM, ON all down 4-7%) likely on sector-wide guidance fears, while energy names (CVX, XOM, COP, OXY, FANG) are rallying on oil strength. Small account size means I need cheap, liquid, defined-risk options plays \u2014 focusing on the biggest movers for premium opportunities both directions.",
+      "focus_read": "Small account ($58 buying power) needs low-priced, liquid underlyings with real moves for cheap defined-risk options plays. Focusing on cheap, high-volume names with notable intraday moves (AAL, F, INTC, HPQ, DKNG, SOFI, NIO, WBD, LCID, PARA) plus a couple liquid ETFs/high-beta names for optionality.",
       "universe_scanned": 272
     }
   }
