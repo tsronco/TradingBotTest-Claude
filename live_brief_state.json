@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-23T14:41:54Z",
-    "runs": 73
+    "last_run_at": "2026-12-24T14:41:59Z",
+    "runs": 74
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-23",
-    "generated_at": "2026-12-23T14:41:54Z",
+    "date": "2026-12-24",
+    "generated_at": "2026-12-24T14:41:59Z",
     "held": [],
     "ideas": [],
-    "market_read": "Quiet pre-holiday tape with a risk-on tilt in the cheap-stock cohort the scanner shortlisted for us: F +10.7% on the week, HPQ +12.7%, DKNG +10.2%, CCL +7.0% and sitting 10% off its 52w high, while INTC (-56% in 3m, IV ~61%) is the only broken name with rich premium. Nothing here changes the account's situation: $58.86 cash, $58.86 options buying power, no positions, no resting orders. Liquidity is also thinning into the holiday \u2014 several Jan-22/29 quotes in CCL, DKNG and NIO are 0.05 x 0.80 wide, so even if capital existed those fills would be unreliable.",
+    "market_read": "Half-session, Christmas Eve: the tape is quiet and risk-on in the beaten-down high-beta cohort \u2014 HOOD +15.6% on the month, SHOP at a 52-week high (+38.6% 1m), COIN +8.3% on the week off its lows, F +8.4%. Liquidity is thinner than usual and it shows: DKNG, LYFT, PYPL and SNAP Jan-22/29 puts are quoting 0.03 x 0.80 wide, so mid prices there are fiction. Nothing in the account has changed \u2014 $58.86 cash, $58.86 options buying power, no positions, no open orders.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Thirty-ninth straight watch-only session: $58.86 cannot place anything on today's shortlist. The cheapest credit spread here is a $0.50-wide SOFI Jan-15 12/11.5 put spread (~$0.04 mid credit, ~$46 collateral) \u2014 technically under the account's balance, but a 4-cent credit on a 5-cent-wide quote is noise after commissions, and $46 is 78% of equity on one trade, so I'm not calling it actionable; the other candidates need $400\u2013$1,200 ($5-wide HPQ 30/28 or 29/28 Jan-15 spreads ~$0.30 mid credit for ~$170 risk is the first one that's a real trade). Cash-secured puts are out of reach entirely: the cheapest is NIO Jan-15 $2.50 at $250 collateral for ~$0.13 mid. Funded to ~$2,500 I'd want, best first: (1) HPQ Jan-15 29/28 put credit spread, ~$0.25 mid credit, $75 risk per spread, short strike 9% under spot with the name +10.6% on the month and no earnings until Feb-23 \u2014 three or four spreads \u2248 $300; (2) CCL Jan-15 29/27.5 put credit spread, ~$0.19 mid credit, ~$131 risk, earnings just cleared 5 days ago and next print not until Mar-29, two spreads \u2248 $260; (3) INTC Jan-15 $57.50 long call at ~$2.85 mid (~$285 debit, defined risk) only if you want the earnings-free window before Jan-28 \u2014 61% IV makes it expensive, so it's third. Spreads need options Level 3, long calls and cash-secured puts Level 2. Until there's roughly $400+ of options buying power the answer stays the same: fund the account or sit out.",
+    "no_trade_reason": "Fortieth straight watch-only session: $58.86 of options buying power cannot place a single structure on today's shortlist, and the holiday half-day spreads make it worse. The nearest-to-affordable thing is a $0.50-wide SOFI Jan-22 12/11.5 put spread (~$0.03\u20130.05 mid credit, ~$47 collateral) \u2014 same call as yesterday, same answer: a 4-cent credit on a penny-wide quote is noise, and $47 is 80% of equity on one trade. Everything else is $100\u2013$500+ of collateral. Funded to ~$2,500 I'd want, best first: (1) HOOD Jan-22 65/62 put credit spread \u2014 short strike 14% below $75.83 spot, name +15.6% on the month and above its 20d, earnings not until Feb-10 so the trade expires clean; mid credit roughly $0.45\u20130.50 for ~$250 risk per spread, two spreads \u2248 $500 committed. (2) COIN Jan-22 85/80 put credit spread \u2014 15% of downside cushion, 74% IV paying well, no earnings until Feb-11; ~$0.70\u20130.90 credit for ~$420 risk, one spread. (3) ORCL Jan-22 105/100 put credit spread \u2014 earnings just cleared 10 days ago, next print Mar-11, spot $120 with the short strike 12.5% below; ~$0.60 credit on ~$440 risk, one spread. All three need options Level 3 (defined-risk spreads); a cash-secured put in any of these names needs $6,100\u2013$10,500 of collateral and is far out of reach. Until there's roughly $500+ of options buying power the answer stays the same: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "AAL",
-        "F",
-        "INTC",
-        "HPQ",
-        "DKNG",
         "SOFI",
-        "NIO",
-        "WBD",
-        "PARA",
-        "CCL",
-        "KEY",
-        "HBAN"
+        "DKNG",
+        "F",
+        "AAL",
+        "SNAP",
+        "COIN",
+        "SHOP",
+        "ORCL",
+        "NOW",
+        "PYPL",
+        "LYFT",
+        "HOOD"
       ],
-      "focus_read": "Small account ($58 buying power) needs low-priced, liquid underlyings with real moves for cheap defined-risk options plays. Focusing on cheap, high-volume names with notable intraday moves (AAL, F, INTC, HPQ, DKNG, SOFI, NIO, WBD, LCID, PARA) plus a couple liquid ETFs/high-beta names for optionality.",
+      "focus_read": "Small account ($58) needs cheap, liquid, high-beta names for defined-risk options plays. Momentum tech/growth names showing strength today (ADBE, CRM, ORCL, NOW, SHOP, COIN, DASH) plus low-priced liquid names (SOFI, F, DKNG, AAL) that fit tiny buying power for cheap options.",
       "universe_scanned": 272
     }
   }
