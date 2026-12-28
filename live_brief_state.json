@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-24T14:41:59Z",
-    "runs": 74
+    "last_run_at": "2026-12-28T14:42:02Z",
+    "runs": 75
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-24",
-    "generated_at": "2026-12-24T14:41:59Z",
+    "date": "2026-12-28",
+    "generated_at": "2026-12-28T14:42:02Z",
     "held": [],
     "ideas": [],
-    "market_read": "Half-session, Christmas Eve: the tape is quiet and risk-on in the beaten-down high-beta cohort \u2014 HOOD +15.6% on the month, SHOP at a 52-week high (+38.6% 1m), COIN +8.3% on the week off its lows, F +8.4%. Liquidity is thinner than usual and it shows: DKNG, LYFT, PYPL and SNAP Jan-22/29 puts are quoting 0.03 x 0.80 wide, so mid prices there are fiction. Nothing in the account has changed \u2014 $58.86 cash, $58.86 options buying power, no positions, no open orders.",
+    "market_read": "Risk-off tape into year-end: semis and high-beta leading lower (NVDA -39% 3m, AMD -8.3% on the week, MU -8.6%, MRNA -7% today) while PLTR sits 2% off its 52-week high and HOOD/COIN hold above their 20-day. IV is still rich in the beaten-down names (COIN ~75%, AMD ~60%, HOOD ~63%), which would pay well for selling premium \u2014 but the account has $58.86 and no positions, so nothing here is placeable. Nothing changed overnight: no fills, no resting orders.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Fortieth straight watch-only session: $58.86 of options buying power cannot place a single structure on today's shortlist, and the holiday half-day spreads make it worse. The nearest-to-affordable thing is a $0.50-wide SOFI Jan-22 12/11.5 put spread (~$0.03\u20130.05 mid credit, ~$47 collateral) \u2014 same call as yesterday, same answer: a 4-cent credit on a penny-wide quote is noise, and $47 is 80% of equity on one trade. Everything else is $100\u2013$500+ of collateral. Funded to ~$2,500 I'd want, best first: (1) HOOD Jan-22 65/62 put credit spread \u2014 short strike 14% below $75.83 spot, name +15.6% on the month and above its 20d, earnings not until Feb-10 so the trade expires clean; mid credit roughly $0.45\u20130.50 for ~$250 risk per spread, two spreads \u2248 $500 committed. (2) COIN Jan-22 85/80 put credit spread \u2014 15% of downside cushion, 74% IV paying well, no earnings until Feb-11; ~$0.70\u20130.90 credit for ~$420 risk, one spread. (3) ORCL Jan-22 105/100 put credit spread \u2014 earnings just cleared 10 days ago, next print Mar-11, spot $120 with the short strike 12.5% below; ~$0.60 credit on ~$440 risk, one spread. All three need options Level 3 (defined-risk spreads); a cash-secured put in any of these names needs $6,100\u2013$10,500 of collateral and is far out of reach. Until there's roughly $500+ of options buying power the answer stays the same: fund the account or sit out.",
+    "no_trade_reason": "Forty-first straight watch-only session: $58.86 of options buying power cannot collateralize any structure on this shortlist \u2014 the cheapest defined-risk spread here is $0.50 wide (~$47 collateral on SOFI Jan-22 12/11.5 for a ~$0.03\u20130.05 mid credit, which is noise and 80% of equity on one trade), and every other spread needs $250\u2013$500. Shares are equally out: the cheapest name, LCID at $2.73, would be 21 shares for $57 \u2014 a full-account bet on a stock down 76% from its high, which I won't recommend. Funded to ~$2,500 I'd want, best first: (1) HOOD Jan-29 65/62 put credit spread \u2014 short strike 13% below $74.80 spot, +13.7% on the month and 4.7% above its 20d, earnings Feb-10 so it expires clean; ~$0.55 mid credit on ~$245 risk, two spreads \u2248 $490 committed. (2) COIN Jan-29 85/80 put credit spread \u2014 13% cushion, 75% IV paying well, no earnings until Feb-11; ~$1.05 mid credit on ~$395 risk, one spread. (3) PLTR Jan-29 175/170 put credit spread \u2014 strongest trend in the universe (+24.8% 1m, 8.2% above 20d), short strike 14% below spot and expiring before the Feb-1 print; ~$0.45 credit on ~$455 risk, one spread. All three need options Level 3 (defined-risk spreads) \u2014 check your approval before assuming. Until there's roughly $500+ of options buying power the answer is unchanged: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
+        "MRNA",
+        "NVDA",
+        "AMD",
+        "MU",
         "SOFI",
-        "DKNG",
-        "F",
-        "AAL",
-        "SNAP",
+        "PLTR",
+        "RIVN",
+        "LCID",
         "COIN",
-        "SHOP",
-        "ORCL",
-        "NOW",
-        "PYPL",
-        "LYFT",
+        "BABA",
+        "SNAP",
         "HOOD"
       ],
-      "focus_read": "Small account ($58) needs cheap, liquid, high-beta names for defined-risk options plays. Momentum tech/growth names showing strength today (ADBE, CRM, ORCL, NOW, SHOP, COIN, DASH) plus low-priced liquid names (SOFI, F, DKNG, AAL) that fit tiny buying power for cheap options.",
+      "focus_read": "Broad risk-off tape with tech/semis and high-beta names leading declines (MRNA -7%, BIDU -4%, NVDA/MU/AMD/DELL weak); small account needs cheap, liquid, high-IV names suited for defined-risk plays.",
       "universe_scanned": 272
     }
   }
