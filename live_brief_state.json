@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-29T14:42:06Z",
-    "runs": 76
+    "last_run_at": "2026-12-30T14:42:11Z",
+    "runs": 77
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-29",
-    "generated_at": "2026-12-29T14:42:06Z",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-30T14:42:11Z",
     "held": [],
     "ideas": [],
-    "market_read": "Quiet year-end tape: F (+4.8% vs 20d) and RIVN (+5.5%) are the only things holding a bid, while HBAN (-10.8% on the month), AAL (-5.4%) and SOFI (-55% off its high) keep leaking. INTC sits at $57.93 with ~71% IV on Feb calls \u2014 rich premium, but a $4+ debit is 7x the account. Nothing changed overnight: no positions, no resting orders, $58.86 of cash and options buying power.",
+    "market_read": "Risk-on, momentum-led tape into year-end: OKTA +16.5% on the week, ZS +9.6%, FTNT +9.4% and NET +6.9% are all printing fresh 52w highs, ABT is +6.8% on the week, and the airlines (AAL/DAL/UAL) are bid. Everything that's moving is a $200\u2013$415 stock, so the moves are irrelevant to $58.86 of buying power. No positions, no resting orders \u2014 same as yesterday.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Forty-second straight watch-only session \u2014 $58.86 cannot collateralize anything on this shortlist. The narrowest defined-risk structure here is the SOFI Jan-22 12/11.5 put spread (~$47 collateral for a ~$0.06 mid credit after the 11.5 debit \u2014 noise, and 80% of equity on one trade); every other spread on this list is $0.50\u2013$1.00 wide and needs $50\u2013$500, an INTC Feb long call is a $400+ debit, and the cheapest share buy (LCID $2.91 \u00d7 20 = $58) is the whole account in a stock 75% off its high. Unchanged from yesterday. Funded to ~$2,500 I'd want, best first: (1) SOFI Feb-5 11.5/12 \u2014 actually sell the Feb-5 12 put / buy the 11.5 put for ~$0.14 mid credit on $36 risk, short strike 8% below $13.08 spot, but note earnings Jan-29 lands inside that expiry, so I'd prefer the Jan-22 12/11.5 (expires clean before the print) at ~$0.12 credit, 3-4 spreads \u2248 $150. (2) F Jan-29 11.5/11 put credit spread \u2014 strongest trend in the shortlist (+4.8% vs 20d), short strike 8% below $12.54, earnings not until Feb-10; ~$0.06 mid credit on ~$44 risk, 4 spreads \u2248 $175, thin credit so it's a size-up-only trade. (3) KHC Feb-5 23/22 put credit spread \u2014 ~$0.17 mid credit on ~$83 risk, 5.6% cushion, but Feb-10 earnings sit just past expiry so it expires clean; 2 spreads \u2248 $166. All three need options Level 3 (defined-risk spreads) \u2014 confirm your approval level. Until there's roughly $500+ of options buying power the answer is the same: fund the account or sit out.",
+    "no_trade_reason": "Forty-third straight watch-only session: $58.86 cannot collateralize anything on today's shortlist. The only structure that technically fits is a SOFI Jan-22 12/11.5 put credit spread (~$50 collateral net of a ~$0.12 mid credit) \u2014 but that is 85% of the account on one $12 stock that's -19% over three months and -1.6% vs its 20d, for a $12 maximum gain; I'd rather hold cash than take that. Everything else on the list is a $200+ underlying where a single spread needs $300\u2013$500 and a long call is a $400\u2013$2,000 debit. Funded to ~$2,500 I'd want, best first: (1) ABT Feb-5 99/97 put credit spread \u2014 strongest clean trend here (+14.5% 3m, +7.1% vs 20d), short strike 12% below $113.04, but Jan-28 earnings sit inside that expiry so I'd shift to the Jan-22 105/103 which expires clean (quotes are wide \u2014 bid 0.11 / ask 1.21 \u2014 fill uncertain, work the mid); ~2 spreads \u2248 $400. (2) DAL Jan-29 75/73 put credit spread, ~$0.20\u20130.30 mid credit on ~$180 risk per spread, 12% cushion, though Jan-12 earnings land inside \u2014 size it as an earnings trade or use the Jan-22 cycle; 2 spreads \u2248 $360. (3) A small long-delta clip in FTNT or NET via a Jan-22 call debit spread (e.g. NET 420/440, ~$6 net debit = $600) to express the breakout with defined risk. All three need options Level 3 (defined-risk spreads) \u2014 confirm your approval level. Until there's roughly $500+ of options buying power the answer stays the same: fund the account or sit out.",
     "refused": false,
     "scan": {
       "focus": [
-        "NIO",
-        "WBD",
-        "SOFI",
-        "F",
+        "ABT",
+        "OKTA",
+        "FTNT",
+        "ZS",
+        "NET",
+        "MRNA",
+        "DDOG",
         "AAL",
-        "LCID",
-        "RIVN",
-        "SNAP",
-        "PARA",
-        "KHC",
-        "HBAN",
-        "INTC"
+        "DAL",
+        "UAL",
+        "SNOW",
+        "SOFI"
       ],
-      "focus_read": "With only ~$59 in account, I need cheap-premium underlyings for defined-risk plays (low-priced stocks/options). Focusing on volatile, liquid, low-price names showing moves today plus a couple of broad ETFs for cheap spreads.",
+      "focus_read": "Account is tiny ($58.86) so I need low-priced, liquid optionable names with real moves for cheap defined-risk plays. Standouts: ABT (+5.6% gap), OKTA (+8%), FTNT (+3.4%), ZS (+5.5%), NET (+4.4%), MRNA (+3.9%), DDOG (+2.3%), AAL/DAL/UAL airline strength, and SNOW momentum. Given capital constraints, low-priced names like F, SOFI, NIO, AAL also considered for cheap stock/options exposure.",
       "universe_scanned": 272
     }
   }
