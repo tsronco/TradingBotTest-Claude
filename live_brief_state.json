@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "last_run_at": "2026-12-30T14:42:11Z",
-    "runs": 77
+    "last_run_at": "2026-12-31T14:41:51Z",
+    "runs": 78
   },
   "last_brief": {
     "account": {
@@ -10,30 +10,30 @@
       "equity": 58.86,
       "options_buying_power": 58.86
     },
-    "date": "2026-12-30",
-    "generated_at": "2026-12-30T14:42:11Z",
+    "date": "2026-12-31",
+    "generated_at": "2026-12-31T14:41:51Z",
     "held": [],
     "ideas": [],
-    "market_read": "Risk-on, momentum-led tape into year-end: OKTA +16.5% on the week, ZS +9.6%, FTNT +9.4% and NET +6.9% are all printing fresh 52w highs, ABT is +6.8% on the week, and the airlines (AAL/DAL/UAL) are bid. Everything that's moving is a $200\u2013$415 stock, so the moves are irrelevant to $58.86 of buying power. No positions, no resting orders \u2014 same as yesterday.",
+    "market_read": "Year-end tape, thin and mixed: FCX is the standout (+9.8% on the week, +9.9% vs its 20d on copper), SLV is stabilizing (+2.7% w/w but -63% from the 52w high), while airlines (UAL/DAL/AAL) and NCLH keep bleeding and NVDA sits -43% from its high. Nothing here changes the arithmetic for this account: $58.86 of cash and options buying power, no positions, no resting orders.",
     "model": "claude-opus-5",
-    "no_trade_reason": "Forty-third straight watch-only session: $58.86 cannot collateralize anything on today's shortlist. The only structure that technically fits is a SOFI Jan-22 12/11.5 put credit spread (~$50 collateral net of a ~$0.12 mid credit) \u2014 but that is 85% of the account on one $12 stock that's -19% over three months and -1.6% vs its 20d, for a $12 maximum gain; I'd rather hold cash than take that. Everything else on the list is a $200+ underlying where a single spread needs $300\u2013$500 and a long call is a $400\u2013$2,000 debit. Funded to ~$2,500 I'd want, best first: (1) ABT Feb-5 99/97 put credit spread \u2014 strongest clean trend here (+14.5% 3m, +7.1% vs 20d), short strike 12% below $113.04, but Jan-28 earnings sit inside that expiry so I'd shift to the Jan-22 105/103 which expires clean (quotes are wide \u2014 bid 0.11 / ask 1.21 \u2014 fill uncertain, work the mid); ~2 spreads \u2248 $400. (2) DAL Jan-29 75/73 put credit spread, ~$0.20\u20130.30 mid credit on ~$180 risk per spread, 12% cushion, though Jan-12 earnings land inside \u2014 size it as an earnings trade or use the Jan-22 cycle; 2 spreads \u2248 $360. (3) A small long-delta clip in FTNT or NET via a Jan-22 call debit spread (e.g. NET 420/440, ~$6 net debit = $600) to express the breakout with defined risk. All three need options Level 3 (defined-risk spreads) \u2014 confirm your approval level. Until there's roughly $500+ of options buying power the answer stays the same: fund the account or sit out.",
+    "no_trade_reason": "Forty-fourth straight watch-only session: $58.86 collateralizes nothing on today's shortlist. The cheapest defined-risk structure available here is an AAL Jan-29 11/10.5 put credit spread (~$0.05 mid credit, ~$45 collateral) \u2014 but AAL is -5% on the month, below its 20d, and reports Jan 26 inside that expiry, so it's 76% of the account at risk for a $5 maximum gain; cash is better. Everything else needs $180\u2013$500 per spread (DAL Jan-29 75/73, GE Feb-5 380/390 call spread) or a $400\u2013$3,500 debit for a single call (NVDA Feb-5 140C ~$7.00 mid = $700; AMD is a $3,000+ ticket). Funded to ~$2,500 I'd want, best first: (1) FCX Jan-29 49/47 put credit spread, ~$0.20 mid credit on ~$180 risk, short strike 13% below $56.68 and expiring after the Jan-21 earnings print is already digested \u2014 actually earnings land Jan 21, inside, so I'd prefer the Jan-22 50/48 which expires the day after and is cleaner, 2 spreads \u2248 $370; (2) USO Jan-29 120/118 put credit spread, ~$0.14 mid on ~$186 risk, no earnings risk and the tightest quotes on the board (bid/ask ~$0.10 wide), 2 spreads \u2248 $370; (3) NVDA Feb-5 140/145 call debit spread, ~$2.10 net debit = $210 per spread, defined risk on a washed-out name holding its 20d, expiring before Feb-24 earnings. All need options Level 3 (defined-risk spreads) \u2014 confirm your approval. Until there's roughly $500+ of options buying power the answer stays the same.",
     "refused": false,
     "scan": {
       "focus": [
-        "ABT",
-        "OKTA",
-        "FTNT",
-        "ZS",
-        "NET",
-        "MRNA",
-        "DDOG",
-        "AAL",
-        "DAL",
+        "FCX",
+        "SLV",
+        "USO",
         "UAL",
-        "SNOW",
-        "SOFI"
+        "DAL",
+        "AAL",
+        "NCLH",
+        "GE",
+        "HD",
+        "AMD",
+        "NVDA",
+        "CCL"
       ],
-      "focus_read": "Account is tiny ($58.86) so I need low-priced, liquid optionable names with real moves for cheap defined-risk plays. Standouts: ABT (+5.6% gap), OKTA (+8%), FTNT (+3.4%), ZS (+5.5%), NET (+4.4%), MRNA (+3.9%), DDOG (+2.3%), AAL/DAL/UAL airline strength, and SNOW momentum. Given capital constraints, low-priced names like F, SOFI, NIO, AAL also considered for cheap stock/options exposure.",
+      "focus_read": "Small account so focusing on cheap, high-volatility, liquid underlyings with real moves today: FCX exploding on copper news, SLV/USO/GLD on commodity spikes, airlines (UAL/DAL/AAL/NCLH/LUV) selling off hard on sector weakness, and a few large-cap tech names giving pullbacks for defined-risk plays.",
       "universe_scanned": 272
     }
   }
