@@ -22701,3 +22701,4 @@
 {"timestamp": "2027-01-01T14:33:28.859697+00:00", "script": "strategy.py", "action": "no_positions", "result": "skipped", "details": {"mode": "live"}}
 {"timestamp": "2027-01-01T14:33:29.114053+00:00", "script": "wheel_strategy.py", "action": "cycle_skipped_market_closed", "result": "skipped", "details": {"mode": "live"}}
 {"timestamp": "2027-01-01T14:33:29.368273+00:00", "script": "long_options_strategy.py", "action": "cycle_skipped_market_closed", "result": "skipped"}
+{"timestamp": "2027-01-01T14:41:12.266205+00:00", "script": "live_brief.py", "action": "market_closed_skip", "result": "success"}
